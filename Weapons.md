@@ -12,8 +12,8 @@ To help players survive in such a punishing world, several weapon mechanics and 
 
 ---
 
-## 🎯 Homing Arrows
+## 🎯 Homing Projectiles (Bows & Tridents)
 
-* **Built-in Homing:** All bows are equipped with a built-in homing capability that automatically tracks target hostiles.
+* **Built-in Homing:** All bows and thrown tridents are equipped with a built-in homing capability that automatically tracks target hostiles.
 * **Multishot Support:** The homing effect fully applies to every arrow fired via the Multishot enchantment.
-* **Configurable:** This feature can be easily disabled in the configuration settings if preferred.
+* **Configurable:** These features can be easily disabled in the configuration settings if preferred.
