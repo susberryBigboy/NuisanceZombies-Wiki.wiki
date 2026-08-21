@@ -26,7 +26,8 @@ This mod drastically overhauls hostiles, introducing specialized behaviors, uniq
 ---
 
 ## 🏹 Skeleton, Stray, Bogged, Parched & Wither Skeleton
-Kiting Expertise: Skeletons carefully stay out of melee range, keeping safe from sword attacks while raining arrows on you.* **Tactical Positioning:** Quickly reposition themselves into strategic line-of-sight angles for precision shooting.
+* **Kiting Expertise:** Skeletons carefully stay out of melee range, keeping safe from sword attacks while raining arrows on you.
+* **Tactical Positioning:** Quickly reposition themselves into strategic line-of-sight angles for precision shooting.
 * **Wither Skeletons:** Devastatingly dangerous when equipped with bows.
 
 ---
