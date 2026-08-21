@@ -5,6 +5,14 @@ Fully compatible with both Singleplayer and Multiplayer!
 
 ---
 
+## ⚠️ Warning / World Safety
+
+> **IMPORTANT:**  
+> Mobs (such as Zombies) are capable of **breaking blocks** and griefing the terrain/structures in this mod.  
+> **Do NOT use this mod in important worlds or builds that you do not want destroyed.** It is strongly recommended to create backups or test this mod in a new world!
+
+---
+
 ## 📖 Overview
 Installing this mod significantly buffs hostiles and increases game difficulty, offering a thrilling and tough survival experience.
 
