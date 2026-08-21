@@ -1,4 +1,3 @@
-Welcome to the NuisanceZombies-Wiki wiki!
 # Nuisance Zombies
 
 Nuisance Zombies is a mod that enhances mobs to turn your Minecraft world into an extreme, hardcore survival challenge.  
@@ -23,6 +22,14 @@ Installing this mod significantly buffs hostiles and increases game difficulty, 
         * Access the in-game Config/Settings menu just like in Singleplayer. *1
         * Homing Arrows will highlight their targets with a **colored glowing effect**.
 
+---
+
+## 🧩 Dependencies & Requirements
+
+* **Client-side Required Dependency**:
+    * **Cloth Config API** is **required** on the client side for both Fabric and NeoForge versions to access the in-game configuration menu.
+* **Optional Dependency (Fabric)**:
+    * **Mod Menu** is optional (Fabric only), but recommended for an easy in-game config interface.
+
 > ⚠️ **Note *1**  
 > Non-admin players will have restricted access to configuration settings when connected to a server.
-
