@@ -55,4 +55,4 @@ This mod drastically overhauls hostiles, introducing specialized behaviors, uniq
 ## 🦇 Phantom
 * **Kidnapping:** They dive down to grab and carry players into the air.
 * **Weight Mechanics:** They struggle with heavy loads and will drop you midway. Wearing heavy armor is highly recommended to make yourself harder to carry!
-* **Favorite Treat:** They love Rotten Flesh. If they spot any dropped nearby, they will release you immediately to feast on it instead.
+* **Bribe with Rotten Flesh:** If you are holding Rotten Flesh in either your main hand or off-hand when grabbed, the Phantom will consume one piece and immediately release you.
