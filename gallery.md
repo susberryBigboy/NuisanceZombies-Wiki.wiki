@@ -9,3 +9,4 @@ Here are some of the mobs enhanced in "Nuisance Zombies."
 | ![Horn Blowing Zombie](images/horn_zombie_2.png)     | **Goat Horn:** Upon detecting a target, it blows a goat horn to summon the nearby herd.                                                                       |
 | ![Phantom Rider Creeper](images/phantom_creeper.png) | **Creeper Bomb:** On the night of a full moon, it appears alongside a Phantom; once it reaches the space above the player, it plummets while already ignited. |
 | ![Phantom Armored Zombie](images/phantom_zombie.png) | **Reinforcement Drop:** A Phantom carrying a zombie clad in gold armor drops the zombie near the player to launch a surprise attack.                          |
+|------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|
