@@ -3,7 +3,8 @@
 
 This page provides a detailed list of configuration options available in **Nuisance Zombies**.
 
-> **_For multiplayer, after changing the settings, enable "Send To Server" in the "Online" tab and then press the save button._**
+### In multiplayer, after changing the settings, enable "Send To Server" in the "Online" tab and then press the save button.
+> When changing settings via commands, the categories used are almost identical to those in this list, so please use it as a reference.
 
 ## ⚙️ Tab: General-1
 
