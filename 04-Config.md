@@ -1,7 +1,7 @@
 
 # Config Settings Reference
 
-This page provides a detailed list of all configuration options available in **Nuisance Zombies**.
+This page provides a detailed list of configuration options available in **Nuisance Zombies**.
 
 > **_For multiplayer, after changing the settings, enable "Send To Server" in the "Online" tab and then press the save button._**
 
