@@ -100,24 +100,25 @@ This page provides a detailed list of configuration options available in **Nuisa
 
 ## ⚙️ Tab: HomingArrow
 
-| Category                    | Setting                | Description                                                                       |
-|:----------------------------|:-----------------------|:----------------------------------------------------------------------------------|
-| **Homing Arrow - Admin**    | `Enabled`              | Enables the Homing Arrow feature for players.                                     |
-| **Homing Arrow - Admin**    | `Detection Range`      | Forward detection reach along the player's crosshair line.                        |
-| **Homing Arrow - Admin**    | `Detection Radius`     | Radius of the cylindrical target detection zone around the crosshair line.        |
-| **Homing Arrow - Admin**    | `Strength`             | Homing trajectory steering strength.                                              |
-| **Homing Arrow - Admin**    | `Max Tracking Ticks`   | Maximum duration (in ticks) the arrow will actively home in on targets.           |
-| **Homing Arrow - Admin**    | `Monster Only`         | Restricts homing target acquisition exclusively to hostile monsters.              |
-| **Homing Arrow - Admin**    | `Target Update Sound`  | Default setting for newly joining players.                                        |
-| **Homing Arrow - Admin**    | `Sound Volume`         | Default setting for newly joining players.                                        |
-| **Homing Arrow - Admin**    | `Sound Pitch`          | Default setting for newly joining players.                                        |
-| **Homing Arrow - Admin**    | `Trigger Condition`    | Default setting for newly joining players.                                        |
-| **Homing Arrow - Personal** | `Trigger Condition`    | Required player stance/pose condition to trigger homing arrows (e.g., Crouching). |
-| **Homing Arrow - Personal** | `Target Update Sound`  | Sound effect played when homing target updates.                                   |
-| **Homing Arrow - Personal** | `Sound Volume`         | Audio volume for target acquisition sound.                                        |
-| **Homing Arrow - Personal** | `Sound Pitch`          | Audio pitch for target acquisition sound.                                         |
-| **Homing Arrow - Personal** | `Lock On Marker`       | Enables colored glowing highlight effect on locked-on targets.                    |
-| **Homing Arrow - Personal** | `Lock On Marker Color` | Glow outline color for locked-on targets.                                         |
+| Category                    | Setting                | Description                                                                      |
+|:----------------------------|:-----------------------|:---------------------------------------------------------------------------------|
+| **Homing Arrow - Admin**    | `Enabled`              | Enables the Homing Arrow feature for players.                                    |
+| **Homing Arrow - Admin**    | `Detection Range`      | Forward detection reach along the player's crosshair line.                       |
+| **Homing Arrow - Admin**    | `Detection Radius`     | Radius of the cylindrical target detection zone around the crosshair line.       |
+| **Homing Arrow - Admin**    | `Strength`             | Homing trajectory steering strength.                                             |
+| **Homing Arrow - Admin**    | `Max Tracking Ticks`   | Maximum duration (in ticks) the arrow will actively home in on targets.          |
+| **Homing Arrow - Admin**    | `Min Speed`            | Minimum trackable speed.                                                         |
+| **Homing Arrow - Admin**    | `Monster Only`         | Restricts homing target acquisition exclusively to hostile monsters.             |
+| **Homing Arrow - Admin**    | `Target Update Sound`  | Default setting for newly joining players.                                       |
+| **Homing Arrow - Admin**    | `Sound Volume`         | Default setting for newly joining players.                                       |
+| **Homing Arrow - Admin**    | `Sound Pitch`          | Default setting for newly joining players.                                       |
+| **Homing Arrow - Admin**    | `Trigger Condition`    | Default setting for newly joining players.                                       |
+| **Homing Arrow - Personal** | `Trigger Condition`    | Required player stance/pose condition to trigger homing arrows (e.g., Sneaking). |
+| **Homing Arrow - Personal** | `Target Update Sound`  | Sound effect played when homing target updates.                                  |
+| **Homing Arrow - Personal** | `Sound Volume`         | Audio volume for target acquisition sound.                                       |
+| **Homing Arrow - Personal** | `Sound Pitch`          | Audio pitch for target acquisition sound.                                        |
+| **Homing Arrow - Personal** | `Lock On Marker`       | Enables colored glowing highlight effect on locked-on targets.                   |
+| **Homing Arrow - Personal** | `Lock On Marker Color` | Glow outline color for locked-on targets.                                        |
 
 ## ⚙️ Tab: Online
 
