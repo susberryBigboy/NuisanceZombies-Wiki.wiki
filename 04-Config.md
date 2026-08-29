@@ -43,9 +43,9 @@ This page provides a detailed list of configuration options available in **Nuisa
 | **Ghast**    | `Swerve Shot`                    | Enables Swerve Shot \(curving trajectory attacks\).                                       |
 | **Phantom**  | `Rapter Swoop Chance`            | Chance for Phantoms to grab and carry away players.                                       |
 | **Witch**    | `Reborn`                         | Reincarnate as Vex or a killer rabbit.                                                    |
-| **Witch**    | `Reborn Rabbit Ratio`            | Rabbit ratio.                                                                             |
-| **Witch**    | `Reborn Armor`                   | Armor value after reincarnation.                                                          |
-| **Witch**    | `Reborn Health`                  | Health value after reincarnation.                                                         |
+| **Witch**    | `Rabbit Chance`                  | Rabbit Chance.                                                                            |
+| **Witch**    | `Armor`                          | Armor value after reincarnation.                                                          |
+| **Witch**    | `Health`                         | Health value after reincarnation.                                                         |
 
 ## ⚙️ Tab: General-2
 
