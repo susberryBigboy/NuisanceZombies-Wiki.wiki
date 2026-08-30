@@ -66,3 +66,8 @@ This mod drastically overhauls hostiles, introducing specialized behaviors, uniq
 * **Kidnapping:** They dive down to grab and carry players into the air.
 * **Weight Mechanics:** Wearing heavy armor is highly recommended to make yourself harder to carry!
 * **Bribe with Rotten Flesh:** If you are holding Rotten Flesh in either your main hand or off-hand when grabbed, the Phantom will consume one piece and immediately release you.
+
+---
+
+## 👩‍🦳 Witch
+* **Reincarnation / Last Laugh:** Defeating a Witch isn't the end of the fight. Upon death, it reincarnates into either a lethal **Killer Bunny** or a **Vex** to take revenge!
