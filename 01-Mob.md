@@ -11,6 +11,7 @@ This mod drastically overhauls hostiles, introducing specialized behaviors, uniq
 | ![Horn Blowing Zombie](images/horn_zombie_2.png)     | **Goat Horn:** Upon detecting a target, it blows a goat horn to summon the nearby herd.                                                                       |
 | ![Phantom Rider Creeper](images/phantom_creeper.png) | **Creeper Bomb:** On the night of a full moon, it appears alongside a Phantom; once it reaches the space above the player, it plummets while already ignited. |
 | ![Phantom Armored Zombie](images/phantom_zombie.png) | **Reinforcement Drop:** A Phantom carrying a zombie clad in gold armor drops the zombie near the player to launch a surprise attack.                          |
+| ![Dragon](images/dragon.png)                         | **Ender Dragon:** Breathes fire, scatters snow, executes body slams, and creates tornadoes to overpower players.\(**ver 1.3 or later**\)                      |
 
 ---
 
@@ -71,3 +72,22 @@ This mod drastically overhauls hostiles, introducing specialized behaviors, uniq
 
 ## 👩‍🦳 Witch
 * **Reincarnation / Last Laugh:** Defeating a Witch isn't the end of the fight. Upon death, it reincarnates into either a lethal **Killer Bunny** or a **Vex** to take revenge!
+
+---
+
+## 🐟 Salmon, Cod, Pufferfish & Tropical Fish \(ver1.3 or later\)
+* **Nocturnal Aggression:** They become extremely aggressive at night.
+* **Leaping Attack:** They will jump out of the water to attack you, even if you are on a boat.
+* **Waterfront Danger:** Walking along the water's edge is no longer safe.
+
+---
+
+## 🦇 Bat \(ver1.3 or later\)
+* **Light Source Defense:** Bats will attack you unless you are holding a Torch or Lantern in either hand.
+* **Noxious Attacks:** While their physical attack damage is minimal, their attacks inflict status effects like Poison.
+
+---
+
+## 🐉 Dragon \(ver1.3 or later\)
+* **Devastating Arsenal:** Dragons breathe fire, scatter snow, perform powerful body slams, and summon tornadoes to repel players.
+* **Ultimate Challenge:** Without adequate equipment, wisdom, and sharp decision-making, standing against a dragon will prove extremely difficult.

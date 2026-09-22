@@ -90,17 +90,22 @@ This page provides a detailed list of configuration options available in **Nuisa
 
 ## ⚙️ Tab: Nightmare
 
-| Category                | Setting                               | Description                                                           |
-|:------------------------|:--------------------------------------|:----------------------------------------------------------------------|
-| **Full Moon Nightmare** | `Zombie Mace Rush`                    | Spawns Zombies equipped with Maces during Full Moon Nightmare events. |
-| **Full Moon Nightmare** | `Zombie Horn Equip Chance`            | Spawn rate for zombies carrying Goat Horns during the event.          |
-| **Full Moon Nightmare** | `Ghast Spawning`                      | Enables Ghasts to spawn in the Overworld during Nightmare events.     |
-| **Full Moon Nightmare** | `Blaze Spawning`                      | Enables Blazes to spawn in the Overworld during Nightmare events.     |
-| **Full Moon Nightmare** | `Phantom Spawning`                    | Enables Phantoms to spawn during Nightmare events.                    |
-| **Full Moon Nightmare** | `Phantom Bomber`                      | Enables Phantoms to carry and drop Zombies or Creepers from above.    |
-| **Full Moon Nightmare** | `Start Tick`                          | Event start time in world ticks (e.g., 13000 for night).              |
-| **Full Moon Nightmare** | `End Tick`                            | Event end time in world ticks (e.g., 23000 for dawn).                 |
-| **Full Moon Nightmare** | `Suppress Horn Warnings During Event` | Suppresses Goat Horn warning alerts during Nightmare events.          |
+| Category                | Setting                               | Description                                                                                                           |
+|:------------------------|:--------------------------------------|:----------------------------------------------------------------------------------------------------------------------|
+| **Full Moon Nightmare** | `Zombie Mace Rush`                    | Spawns Zombies equipped with Maces during Full Moon Nightmare events.                                                 |
+| **Full Moon Nightmare** | `Zombie Horn Equip Chance`            | Spawn rate for zombies carrying Goat Horns during the event.                                                          |
+| **Full Moon Nightmare** | `Zombie Emerging`                     | Enables nightmare zombies to emerge from the ground near players during the Nightmare Event.                          |
+| **Full Moon Nightmare** | `Zombie Emerging Spawn Chance`        | The probability of successfully spawning a zombie when an emerging attempt occurs. (0.5 = 50%)                        |
+| **Full Moon Nightmare** | `Zombie Emerging Spawn Interval`      | The interval (in seconds) at which the game attempts to spawn emerging zombies.                                       |
+| **Full Moon Nightmare** | `Zombie Emerging Spawn Check Radius`  | The radius (in blocks) around the player used to count existing zombies before attempting to spawn a new one.         |
+| **Full Moon Nightmare** | `Zombie Emerging Spawn Limit`         | If the number of zombies within the check radius reaches this limit, spawning of new emerging zombies will be paused. |
+| **Full Moon Nightmare** | `Ghast Spawning`                      | Enables Ghasts to spawn in the Overworld during Nightmare events.                                                     |
+| **Full Moon Nightmare** | `Blaze Spawning`                      | Enables Blazes to spawn in the Overworld during Nightmare events.                                                     |
+| **Full Moon Nightmare** | `Phantom Spawning`                    | Enables Phantoms to spawn during Nightmare events.                                                                    |
+| **Full Moon Nightmare** | `Phantom Bomber`                      | Enables Phantoms to carry and drop Zombies or Creepers from above.                                                    |
+| **Full Moon Nightmare** | `Start Tick`                          | Event start time in world ticks (e.g., 13000 for night).                                                              |
+| **Full Moon Nightmare** | `End Tick`                            | Event end time in world ticks (e.g., 23000 for dawn).                                                                 |
+| **Full Moon Nightmare** | `Suppress Horn Warnings During Event` | Suppresses Goat Horn warning alerts during Nightmare events.                                                          |
 
 ## ⚙️ Tab: HomingArrow
 
